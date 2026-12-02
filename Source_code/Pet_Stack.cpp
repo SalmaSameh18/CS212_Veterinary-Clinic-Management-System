@@ -42,7 +42,7 @@ void VisitStack::display() const {
 		cout << "Visit history stack is empty.\n";
 		return;
 	}
-	cout << "Visit History(Most Recent First):\n";
+	cout << "Visit History (Most Recent First):\n";
 	for (int i = topIndex; i >= 0; i--) {
 		cout << "-" << items[i] << "\n";
 	}
