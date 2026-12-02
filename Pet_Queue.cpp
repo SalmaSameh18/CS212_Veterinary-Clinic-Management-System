@@ -105,7 +105,7 @@ void PetQueue::display() const
 {
     if (isEmpty())
     {
-        cout << "Queue is empty.\n";
+        cout << " Waiting queue is empty.\n";
         return;
     }
 
@@ -120,9 +120,5 @@ void PetQueue::display() const
         }
     }
     cout << "\n";
-}
-int main()
-{
-    cout << "Hello World!\n";
 }
 
