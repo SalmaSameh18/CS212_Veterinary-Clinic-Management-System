@@ -19,9 +19,10 @@ class PetList
      PetList() ;
     ~PetList();
 
+int copyToArray(Pet arr[], int capacity) const;
     bool insert(const Pet& p);
     bool deletePet(int id);
-    bool updatePet(int id, const Pet& updatePet);
+    bool updatePet(int id, const Pet& updatedPet);
     Pet* search(int id);
     void display() const;
     bool isEmpty() const;
