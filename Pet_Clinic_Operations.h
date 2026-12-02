@@ -1,47 +1,48 @@
-#ifndef PET_CLINIC_OPERATIONS_H
-#define PET_CLINIC_OPERATIONS_H
+#ifndef Pet_Clinic_Operation_H
+#define Pet_Clinic_Operation_H
 
 #include <string>
 #include "Pet.h"
 #include "Pet_List.h"
-#include "pet_BST.h"
-#include "Pet_Queue.h"
-#include "Pet_Stack.h"
+#include"Pet_BST.h"
+#include"Pet_Queue.h"
+#include"Pet_Stack.h"
 
 using namespace std;
 
-class ClinicOperations
+class Clinicoperations 
 {
 private:
-    static const int MAX_CLINIC_PETS = 100;
 
-    PetList& petList;
-    PetBST& petTree;
-    PetQueue& waitingQueue;
-    VisitStack& visitHistory;
+	static const int MAX_CLINIC_PETS = 100;
 
-    int readInt(const string& prompt) const;
-    string readLine(const string& prompt) const;
+	PetList& petList;
+	PetBST& petTree;
+	PetQueue& waitingQueue;
+	VisitStack& visitHistory;
+
+	int readInt(const string& prompt) const;
+	string readline(const string& prompt) const;
 
 public:
-    ClinicOperations(PetList& list, PetBST& tree,
-                     PetQueue& queue, VisitStack& history);
+	Clinicoperations(PetList& list, PetBST&tree, PetQueue& queue, VisitStack& history);
+	  
+	bool validatePetID(int id) const;
+	bool validatePetInput(const Pet& p) const;
 
-    bool validatePetID(int id) const;
-    bool validatePetInput(const Pet& p) const;
+	bool registerPetForVisit();
+	bool updatePetRecord();
+	bool deletePetRecord();
+	bool checkInPet();
+	bool completeVisit();
+	bool sortPetsByName() const;
 
-    bool registerPetForVisit();
-    bool updatePetRecord();
-    bool deletePetRecord();
-    bool checkInPet();
-    bool completeVisit();
-    void sortPetsByName() const;
+	bool undoLastVisit();
+	bool searchById()const;
+	bool searchByName()const;
+	bool displaySystemOverview()const;
+	void runMenu();
 
-    bool undoLastVisit();
-    void searchPetById() const;
-    void searchPetByName() const;
-    void displaySystemOverview() const;
-    void runMenu();
+
 };
-
-#endif // PET_CLINIC_OPERATIONS_H
+#endif // Pet_Clinic_Operation_H
