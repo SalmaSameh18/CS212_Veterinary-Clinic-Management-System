@@ -1,97 +1,85 @@
-#include "Pet_Queue.h"
+#include"Pet_Queue.h"
 #include <iostream>
-
 using namespace std;
 
 PetQueue::PetQueue()
 {
     count = 0;
 }
-
-bool PetQueue::isEmpty() const
+bool PetQueue::isEmpty()const
 {
     return count == 0;
 }
-
-bool PetQueue::isFull() const
+bool PetQueue::isFull()const
 {
     return count >= MAX_QUEUE_SIZE;
 }
-
-int PetQueue::size() const
+int PetQueue::size()const
 {
     return count;
 }
-
-bool PetQueue::enqueue(int id, int priority)
+bool PetQueue::enqueue(int id,int priority)
 {
     if (isFull())
     {
         return false;
     }
-
     int pos = count;
     while (pos > 0 && items[pos - 1].priority < priority)
     {
         items[pos] = items[pos - 1];
         pos--;
     }
-
     items[pos].id = id;
     items[pos].priority = priority;
     count++;
     return true;
 }
-
 bool PetQueue::dequeue(int& id)
 {
-    if (isEmpty())
+    if (isEmpty()) 
     {
         return false;
     }
-
     id = items[0].id;
-    for (int i = 0; i < count - 1; i++)
+    for (int i = 0;i < count - 1;i++)
     {
         items[i] = items[i + 1];
     }
     count--;
     return true;
 }
-
-bool PetQueue::front(int& id) const
+bool PetQueue::front(int& id) const 
 {
-    if (isEmpty())
+    if (isalnumEmpty()) 
     {
         return false;
     }
     id = items[0].id;
     return true;
 }
-
 bool PetQueue::rear(int& id) const
 {
-    if (isEmpty())
-    {
-        return false;
-    }
-    id = items[count - 1].id;
-    return true;
+	if (isEmpty())
+	{
+		return false;
+	}
+	id = items[count - 1].id;
+	return true;
 }
-
-bool PetQueue::contains(int id) const
+bool PetQueue::contains(int id)const
 {
-    for (int i = 0; i < count; i++)
+	for (int i = 0; i < count; i++)
     {
-        if (items[i].id == id)
+		if (items[i].id == id)
         {
-            return true;
-        }
-    }
-    return false;
-}
+			return true;
+		}
+	}
+	return false;
 
-bool PetQueue::removeById(int id)
+}
+bool PetQueue::removeById(int id) 
 {
     int foundIdx = -1;
     for (int i = 0; i < count; i++)
@@ -102,36 +90,39 @@ bool PetQueue::removeById(int id)
             break;
         }
     }
-
-    if (foundIdx == -1)
+    if (foundIdx == -1) 
     {
         return false;
     }
-
-    for (int i = foundIdx; i < count - 1; i++)
+    for(int i = foundIdx; i < count - 1; i++)
     {
         items[i] = items[i + 1];
     }
     count--;
     return true;
 }
-
-void PetQueue::display() const
+void PetQueue::display() const 
 {
     if (isEmpty())
     {
-        cout << "Waiting queue is empty.\n";
+        cout << "Queue is empty.\n";
         return;
     }
 
-    cout << "Waiting Queue (Front -> Rear): ";
+    cout << "Waiting Queue(Front->Rear): ";
+
     for (int i = 0; i < count; i++)
     {
         cout << "[ID: " << items[i].id << ", P:" << items[i].priority << "]";
-        if (i < count - 1)
+        if (i < count - 1) 
         {
             cout << " -> ";
         }
     }
     cout << "\n";
 }
+int main()
+{
+    cout << "Hello World!\n";
+}
+
