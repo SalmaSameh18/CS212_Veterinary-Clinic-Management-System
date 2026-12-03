@@ -2,7 +2,22 @@
 
 <p align="center">
   <strong>CS212 – Data Structures Project</strong><br>
-  A console-based C++ application for managing veterinary clinic operations.
+  # Veterinary Clinic Management System
+
+### CS212 – Data Structures | Project Idea #17
+
+**Misr University for Science & Technology (MUST)**  
+**College of Information Technology**
+
+---
+
+| Project Information | Details |
+|:---|:---|
+| **Academic Year** | Fall 2026–2027 |
+| **Practical Section** | 7182 |
+| **Team Number** | 17 |
+
+---
 </p>
 
 ---
