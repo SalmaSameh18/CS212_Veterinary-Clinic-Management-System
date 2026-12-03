@@ -16,7 +16,7 @@ public:
 	PetQueue();
 
 	bool isEmpty() const;
-	bool IsFull() const;
+	bool isFull() const;
 	int size() const;
 
 	bool enqueue(int id, int priority=0);
