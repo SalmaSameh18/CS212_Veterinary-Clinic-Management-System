@@ -51,7 +51,7 @@ bool PetQueue::dequeue(int& id)
 }
 bool PetQueue::front(int& id) const 
 {
-    if (isalnumEmpty()) 
+    if (isEmpty()) 
     {
         return false;
     }
