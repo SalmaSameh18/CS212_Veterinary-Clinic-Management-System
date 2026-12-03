@@ -1,54 +1,108 @@
-# Veterinary Clinic Management System — Test Cases
+# Veterinary Clinic System — Test Cases
 
-## Category 1: Normal Operation
+Console application (menu-driven) using: **Linked List**, **BST**, **Priority Queue**, **Stack**, **Linear Search**, **Insertion Sort**.
 
-| Test ID | Test Scenario | Input Data / Action | Expected Output | Actual Output | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-01** | Register new pet records (`Option 1`) | Register IDs `100` (`Joy`), `101` (`Meme`), `102` (`Mohsen`), `103` (`Tom`), `104` (`Lili`), `105` (`Coco`), `106` (`Cleo`), `107` (`Liza`), `108` (`Zico`), `109` (`Niko`) | Records are added to `PetList` and `PetBST` and confirmation is displayed. | `Pet "<Name>" (ID: <ID>) registered successfully.` | **PASS** |
-| **TC-02** | Check-in pets to waiting queue (`Option 2`) | Check-in ID `102` (Priority `2`), ID `101` (Priority `0`), ID `103` (Priority `1`) | Pets are enqueued into `PetQueue` ordered by priority (`2` -> `1` -> `0`). | `Checked in <Name> (ID: <ID>) with priority <P>.` | **PASS** |
-| **TC-03** | Complete next visit (`Option 3`) | Choose `3`, enter treatment note: `"Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment"` | Dequeues ID `102` (Priority `2`), updates `medicalNote` in `PetList` and `PetBST`, and pushes log to `VisitStack`. | `Treating Pet: Mohsen (ID: 102, Owner: Mostafa)` -> `Visit completed, medical note updated, and visit logged to stack.` | **PASS** |
-| **TC-04** | Undo / Pop last visit log (`Option 4`) | Choose `4` after completing visit for ID `102` | Pops the latest visit entry from `VisitStack` and displays it. | `Popped latest visit log: Pet #102 (Mohsen) - Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | **PASS** |
-| **TC-05** | Update existing pet record (`Option 8`) | Choose `8`, ID: `102`, Name: `Mohsen`, Species: `Turtle`, Age: `1`, Gender: `Male`, Owner: `Mostafa`, Phone: `01098765432`, Note: `"Deep wound bleeding on head"` | Updates record fields in both `PetList` and `PetBST` while keeping ID `102`. | `Pet ID 102 updated in both Linked List and BST.` | **PASS** |
-| **TC-06** | Delete existing pet record (`Option 9`) | Choose `9`, ID: `108` (`Zico`) | Deletes ID `108` from `PetList` and `PetBST` and updates counts. | `Pet ID 108 deleted from records.` | **PASS** |
+Priority levels: `0 = normal`, `1 = urgent`, `2 = emergency`.
 
-## Category 2: Empty Structure
+## Summary
 
-| Test ID | Test Scenario | Input Data / Action | Expected Output | Actual Output | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-07** | Undo / Pop when `VisitStack` is empty (`Option 4`) | Choose `4` when `VisitStack` is empty | Displays a message that the stack is empty without error. | `Visit history stack is empty. Nothing to undo/pop.` | **PASS** |
-| **TC-08** | Complete visit when `PetQueue` is empty (`Option 3`) | Choose `3` when `waitingQueue` has no pets | Displays a message that no pets are waiting in the queue. | `No pets currently waiting in the queue.` | **PASS** |
-| **TC-09** | Display overview with empty structures (`Option 10`) | Choose `10` when a structure (such as `VisitStack`) is empty | Shows size `0` and displays the empty-state message for that structure. | `Visit Stack Size: 0` / `Visit history stack is empty.` | **PASS** |
+| Section | Feature | Test Cases | Passed |
+|---|---|---|---|
+| 1 | Register New Pet (option 1) | TC-01 to TC-10 | 10 / 10 |
+| 2 | Check-In to Priority Queue (option 2) | TC-11 to TC-13 | 3 / 3 |
+| 3 | Complete Visit and Visit Stack (options 3, 4) | TC-14 to TC-15 | 2 / 2 |
+| 4 | Search and Sort (options 5, 6, 7) | TC-16 to TC-18 | 3 / 3 |
+| 5 | Update Record and System Overview (options 8, 10) | TC-19 to TC-20 | 2 / 2 |
+| 6 | Empty States, Not-Found Cases and Error Handling | TC-21 to TC-37 | 17 / 17 |
+| | **Total** | **37** | **37 / 37** |
 
-## Category 3: Boundary and Single Item
+---
 
-| Test ID | Test Scenario | Input Data / Action | Expected Output | Actual Output | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-10** | First record insertion (`Option 1`) | Insert first record ID `100` (`Joy`) into empty `PetList` and `PetBST` | Initializes `head` in `PetList` and `root` in `PetBST` (`size = 1`). | `Pet "Joy" (ID: 100) registered successfully.` | **PASS** |
-| **TC-11** | Delete leaf/last and middle nodes (`Option 9`) | Delete ID `108` (last/leaf node) and ID `103` (middle node) | Updates pointers in `PetList` and `PetBST` and removes `103` from queue. | `Pet ID 108 deleted from records.` / `Pet ID 103 deleted from records and removed from waiting queue.` | **PASS** |
-| **TC-12** | Maximum capacity check (`MAX = 100`) | Attempt insertion/enqueue/push when `count == 100` | Rejects adding beyond `MAX` (`100`) and displays a full/error message. | `Error: Waiting queue is full.` / `Error: Could not insert into linked list (may be full).` | **PASS** |
+## 1. Registering New Pets (Option 1)
 
-## Category 4: Invalid Data
+**Expected result for all:** the pet is accepted and the system prints `Pet "<name>" (ID: <id>) registered successfully.`
 
-| Test ID | Test Scenario | Input Data / Action | Expected Output | Actual Output | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-13** | Non-numeric and invalid menu input | Enter `"abs"`, then `19` in the main menu | Handles invalid input safely and prompts again without crashing. | `Invalid input. Please enter a valid integer.` / `Invalid menu option. Try again.` | **PASS** |
-| **TC-14** | Duplicate Pet ID (`Option 1`) | Choose `1`, enter existing ID `102` | Rejects duplicate ID and shows an error message. | `Error: A pet with ID 102 already exists.` | **PASS** |
-| **TC-15** | Invalid ID (`<= 0`) and negative age (`Option 1`) | Enter ID `-1`; then enter ID `109` with Age `-2` | Rejects non-positive ID and negative age with clear error messages. | `Error: ID must be greater than 0.` / `Error: Pet age cannot be negative.` | **PASS** |
-| **TC-16** | Non-existent Pet ID (`Options 2, 5, 9`) | Check-in ID `109` (before registration); Search ID `1`; Delete ID `109` (before registration) | Reports that the ID was not found without changing system data. | `Error: Pet ID 109 not found. Register the pet first.` / `No pet found with ID 1.` / `Error: Pet with ID 109 was not found.` | **PASS** |
-| **TC-17** | Non-existent Pet Name (`Option 6`) | Choose `6`, enter `"Asya"` | Reports that no pet with that name was found. | `No pet found with name "Asya".` | **PASS** |
+| TC | Pet ID | Name | Species | Age | Gender | Owner | Phone | Medical Note | Actual Result | Status | Page |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| TC-01 | 100 | Joy | Dog | 1 | Male | Karma | 01020056565 | Nail trimming and ear cleaning | Registered successfully | ✅ Pass | 1 |
+| TC-02 | 101 | Meme | Cat | 2 | Female | Lucy | 01000000005 | Annual checkup and rabies vaccination | Registered successfully | ✅ Pass | 2 |
+| TC-03 | 102 | Mohsen | Turtle | 5 | Male | Mostafa | 01076453879 | Deep wound bleeding on head | Registered successfully | ✅ Pass | 2 |
+| TC-04 | 103 | Tom | Cat | 3 | Male | Gamal | 01056464646 | Difficulty breathing and high fever | Registered successfully | ✅ Pass | 3 |
+| TC-05 | 104 | Lili | Cat | 2 | Female | Lina | 01098763524 | checkup | Registered successfully | ✅ Pass | 4 |
+| TC-06 | 105 | Coco | Rabbit | 1 | Female | Bela | 01087654567 | checkup | Registered successfully | ✅ Pass | 5 |
+| TC-07 | 106 | Cleo | Turtle | 2 | Male | Khadija | 01065476856 | checkup | Registered successfully | ✅ Pass | 6 |
+| TC-08 | 107 | Liza | Cat | 1 | Female | Liza | 01087654367 | Checkup | Registered successfully | ✅ Pass | 7 |
+| TC-09 | 108 | Zico | Cat | 2 | Male | Zeyad | 01093421321 | checkup | Registered successfully | ✅ Pass | 8 |
+| TC-10 | 109 | Niko | Dog | 3 | Male | Suzi | 01111234563 | checkup | Registered successfully | ✅ Pass | 9 |
 
-## Category 5: Integration
+---
 
-| Test ID | Test Scenario | Input Data / Action | Expected Output | Actual Output | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-18** | Full workflow for Pet ID `102` (`Mohsen`) | Register (`1`) -> Check-in with Priority `2` (`2`) -> Complete Visit (`3`) -> Pop Log (`4`) -> Search ID (`5`) -> Update (`8`) | Record stays synchronized across `PetList`, `PetBST`, `PetQueue`, and `VisitStack`. | All steps executed with matching record details and medical notes. | **PASS** |
-| **TC-19** | Delete pet present in waiting queue (`Option 9` + `Option 10`) | Delete ID `103` (`Tom`) while in `PetQueue` (Priority `1`), then view `Option 10` | Removes ID `103` from `PetList`, `PetBST`, and `PetQueue` with matching sizes. | `Pet ID 103 deleted from records and removed from waiting queue.` -> `Linked List Size: 8`, `BST Size: 8`, `Waiting Queue Size: 2`. | **PASS** |
+## 2. Waiting Queue Check-In (Option 2)
 
-## Category 6: Algorithm and Complexity
+| TC | Test Case | Input | Expected Result | Actual Result | Status | Page |
+|---|---|---|---|---|---|---|
+| TC-11 | Check in a normal-priority pet | Pet ID `101` (Meme), priority `0` | Pet is added to the queue with priority 0 | `Checked in Meme (ID: 101) with priority 0.` | ✅ Pass | 10 |
+| TC-12 | Check in an urgent pet | Pet ID `103` (Tom), priority `1` | Pet is added to the queue with priority 1 | `Checked in Tom (ID: 103) with priority 1.` | ✅ Pass | 10 |
+| TC-13 | Check in an emergency pet | Pet ID `102` (Mohsen), priority `2` | Pet is added to the queue with priority 2 | `Checked in Mohsen (ID: 102) with priority 2.` | ✅ Pass | 11 |
 
-| Test ID | Algorithm / Operation | Input Data / Action | Output & Complexity | Time Complexity | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-20** | BST Search (`Option 5`) & Traversals (`Option 10`) | Search ID `102`; display `Inorder` and `Preorder` on IDs `100..107` | Finds ID `102`; `Inorder` prints IDs `100` to `107`; `Preorder` prints `100` to `107`. | Average: $O(\log n)$, Worst (skewed): $O(n)$, Traversal: $O(n)$ | **PASS** |
-| **TC-21** | Linear Search by Name (`Option 6`) | Search `"Liza"` (found) and `"Asya"` (not found) | Returns matching record(s) for `"Liza"` or not-found message for `"Asya"`. | Best: $O(1)$, Average/Worst: $O(n)$ | **PASS** |
-| **TC-22** | Insertion Sort by Name (`Option 7`) | Choose `7` on registered pets (`Cleo` through `Zico`) | Displays all pets sorted alphabetically (`A` to `Z`) by name. | Best: $O(n)$, Average/Worst: $O(n^2)$ | **PASS** |
-| **TC-23** | Priority Queue Enqueue/Dequeue & Stack Push/Pop | Enqueue priorities `2, 1, 0`; dequeue (`Option 3`); push/pop visit log (`Option 4`) | Highest priority dequeues first; stack operates in LIFO order within `MAX = 100`. | Queue: $O(n)$, Stack: $O(1)$ | **PASS** |
+---
+
+## 3. Completing Visits and Visit History Stack (Options 3 and 4)
+
+| TC | Test Case | Input | Expected Result | Actual Result | Status | Page |
+|---|---|---|---|---|---|---|
+| TC-14 | Complete next visit (highest priority served first) | Option `3`, treatment note: `Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | Mohsen (priority 2) is treated first, even though Meme was checked in earlier. Medical note is updated and the visit is pushed to the stack | `Treating Pet: Mohsen (ID: 102, Owner: Mostafa)` then `Visit completed, medical note updated, and visit logged to stack.` | ✅ Pass | 11 |
+| TC-15 | Pop last visit log (undo) | Option `4` | The most recent visit log is popped from the stack and displayed | `Popped latest visit log: Pet #102 (Mohsen) - Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | ✅ Pass | 11 |
+
+---
+
+## 4. Search and Sorting (Options 5, 6, 7)
+
+| TC | Test Case | Input | Expected Result | Actual Result | Status | Page |
+|---|---|---|---|---|---|---|
+| TC-16 | Search by ID (BST), existing pet | Option `5`, ID `102` | Pet record is displayed | `Found -> ID: 102, Name: Mohsen, Species: Turtle, Age: 5, Owner: Mostafa, Note: Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | ✅ Pass | 12 |
+| TC-17 | Search by Name (Linear Search), existing pet | Option `6`, name `Liza` | Matching pet is displayed | `Match -> ID: 107, Name: Liza, Age: 1, Owner: Liza` | ✅ Pass | 12 |
+| TC-18 | Sort and display pets by name (Insertion Sort) | Option `7` | Pets listed in alphabetical order | Cleo, Coco, Joy, Lili, Liza, Meme, Mohsen, Tom, Zico (9 pets, correct alphabetical order) | ✅ Pass | 13 |
+
+---
+
+## 5. Updating Records and System Overview (Options 8 and 10)
+
+| TC | Test Case | Input | Expected Result | Actual Result | Status | Page |
+|---|---|---|---|---|---|---|
+| TC-19 | Update an existing pet record | Option `8`, ID `102`. New values: Name `Mohsen`, Species `Turtle`, Age `1`, Gender `Male`, Owner `Mostafa`, Phone `01098765432`, Note `Deep wound bleeding on head` | Record is updated in both the Linked List and the BST | `Pet ID 102 updated in both Linked List and BST.` | ✅ Pass | 14 |
+| TC-20 | Display full system overview (populated) | Option `10` | Shows structure sizes, all pet records, BST inorder and preorder, waiting queue, and visit stack | Linked List Size: 8, BST Size: 8, Waiting Queue Size: 2, Visit Stack Size: 0. Pets 100 to 107 listed with the updated data for ID 102 (Age 1, new phone). BST Inorder and Preorder: 100, 101, 102, 103, 104, 105, 106, 107. Waiting Queue (Front to Rear): `[ID: 103, P:1] -> [ID: 101, P:0]`. `Visit history stack is empty.` | ✅ Pass | 15–16 |
+
+---
+
+## 6. Empty States, Not-Found Cases and Error Handling
+
+| TC | Test Case | Input | Expected Result | Actual Result | Status | Page |
+|---|---|---|---|---|---|---|
+| TC-21 | System overview when everything is empty | Option `10` on an empty system | All sizes are 0 and "empty" messages are shown | All sizes `0`. `No pet records in the linked list.` `BST Inorder: BST is empty.` `BST Preorder: BST is empty.` `Waiting queue is empty.` `Visit history stack is empty.` | ✅ Pass | 16 |
+| TC-22 | Register with a duplicate ID | Option `1`, ID `102` (already exists) | Registration is rejected | `Error: A pet with ID 102 already exists.` | ✅ Pass | 17 |
+| TC-23 | Register with an invalid ID | Option `1`, ID `-1` | Registration is rejected | `Error: ID must be greater than 0.` | ✅ Pass | 17 |
+| TC-24 | Register with a negative age | Option `1`, ID `109`, Age `-2` | Registration is rejected | `Error: Pet age cannot be negative.` | ✅ Pass | 18 |
+| TC-25 | Non-numeric menu choice | Menu option `abs` | Input is rejected and the menu asks again | `Invalid input. Please enter a valid integer.` | ✅ Pass | 18 |
+| TC-26 | Menu option out of range | Menu option `19` | Option is rejected and the menu asks again | `Invalid menu option. Try again.` | ✅ Pass | 18 |
+| TC-27 | EOF input (Ctrl+Z) during registration | Option `1`, ID `200`, then `^Z` at the name prompt | Program handles EOF without crashing | Prompts for species and age were skipped and `Invalid input. Please enter a valid integer.` was printed. No crash | ✅ Pass | 19 |
+| TC-28 | Check in a pet that is not registered | Option `2`, ID `109` | Check-in is rejected | `Error: Pet ID 109 not found. Register the pet first.` | ✅ Pass | 19 |
+| TC-29 | Check in with priority too high | Option `2`, ID `105`, priority `99` | Check-in is rejected | `Error: Priority must be between 0 and 2.` | ✅ Pass | 20 |
+| TC-30 | Check in with negative priority | Option `2`, ID `105`, priority `-6` | Check-in is rejected | `Error: Priority must be between 0 and 2.` | ✅ Pass | 20 |
+| TC-31 | Complete visit with an empty queue | Option `3` with no pets waiting | Friendly message, no crash | `No pets currently waiting in the queue.` | ✅ Pass | 21 |
+| TC-32 | Undo with an empty visit stack | Option `4` with an empty stack | Friendly message, no crash | `Visit history stack is empty. Nothing to undo/pop.` | ✅ Pass | 21 |
+| TC-33 | Search by ID, not found | Option `5`, ID `1` | Not-found message | `No pet found with ID 1.` | ✅ Pass | 22 |
+| TC-34 | Search by ID with mixed input | Option `5`, input `12abc` | Handled without crashing | `No pet found with ID 12.` (only the leading number `12` was read). See note 3 | ✅ Pass | 22 |
+| TC-35 | Search by name, not found | Option `6`, name `Asya` | Not-found message | `No pet found with name "Asya".` | ✅ Pass | 23 |
+| TC-36 | Delete a pet that does not exist | Option `9`, ID `109` | Error message, no crash | `Error: Pet with ID 109 was not found.` | ✅ Pass | 23 |
+| TC-37 | Exceed visit stack capacity and exit | Many visits logged for Pet #100 (Max), then option `0` | System handles many visit logs without crashing and exits cleanly | Visit notes #11 down to #1 are displayed (newest first, LIFO order). Then `Exiting system. Goodbye!` | ✅ Pass | 24 |
+
+---
+
+## Notes
+
+1. **Expected Results** were written based on the program's behavior and the requirements of each feature. Double-check them against your project guidelines.
+2. **Missing screenshot:** there is no screenshot of a successful delete (option 9). Pets 108 and 109 appear in the registration tests but not in later outputs (the sort in TC-18 shows 9 pets and the overview in TC-20 shows 8). It is a good idea to add a screenshot of a successful delete.
+3. **TC-34:** `12abc` is accepted as ID `12`. The program does not crash, but you could mention it as a known behavior, or reject the whole input as invalid.
+4. **TC-37:** the screenshot is cropped at the top, so the message about the capacity limit is not visible. Consider adding a screenshot that shows it.
+5. **BST shape:** the inorder and preorder outputs are identical because the IDs were inserted in ascending order, which makes the BST skewed.
