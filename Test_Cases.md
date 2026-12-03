@@ -84,15 +84,3 @@ Priority levels: `0 = normal`, `1 = urgent`, `2 = emergency`.
 | TC-35 | Search by name, not found | Option `6`, name `Asya` | Not-found message | `No pet found with name "Asya".` | ✅ Pass | 23 | 
 | TC-36 | Delete a pet that does not exist | Option `9`, ID `109` | Error message, no crash | `Error: Pet with ID 109 was not found.` | ✅ Pass | 23 | 
 | TC-37 | Exceed visit stack capacity and exit | Many visits logged for Pet #100 (Max), then option `0` | System handles many visit logs without crashing and exits cleanly | Visit notes #11 down to #1 are displayed (newest first, LIFO order). Then `Exiting system. Goodbye!` | ✅ Pass | 24 | 
-
-## Notes
-
-1. **Expected Results** were written based on the program's behavior and the requirements of each feature. Double-check them against your project guidelines.
-
-2. **TC-19 (Delete):** Added based on the console screenshot confirming deletion of Pet ID `108` (`Pet ID 108 deleted from records.`), which explains why Zico (`108`) appears in the sort (`TC-17`, 9 pets) but is absent in the subsequent overview (`TC-20`, 8 pets). Update the page number once the screenshot is added to your report.
-
-3. **TC-34:** `12abc` is accepted as ID `12`. The program does not crash, but you could mention it as a known behavior, or reject the whole input as invalid.
-
-4. **TC-37:** the screenshot is cropped at the top, so the message about the capacity limit is not visible. Consider adding a screenshot that shows it.
-
-5. **BST shape:** the inorder and preorder outputs are identical because the IDs were inserted in ascending order, which makes the BST skewed.
