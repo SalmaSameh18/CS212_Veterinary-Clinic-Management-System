@@ -1,23 +1,16 @@
-# Veterinary Clinic Management System
+
+<h1 align="center">Veterinary Clinic Management System</h1>
 
 <p align="center">
-  <strong>CS212 – Data Structures Project</strong><br>
-  # Veterinary Clinic Management System
+  <strong>CS212 – Data Structures | Project Idea #17</strong><br>
+  <strong>Misr University for Science & Technology (MUST)</strong><br>
+  College of Information Technology
+</p>
 
-### CS212 – Data Structures | Project Idea #17
-
-**Misr University for Science & Technology (MUST)**  
-**College of Information Technology**
-
----
-
-| Project Information | Details |
-|:---|:---|
-| **Academic Year** | Fall 2026–2027 |
-| **Practical Section** | 7182 |
-| **Team Number** | 17 |
-
----
+<p align="center">
+  <strong>Academic Year:</strong> Fall 2026–2027<br>
+  <strong>Practical Section:</strong> 7182<br>
+  <strong>Team:</strong> 17
 </p>
 
 ---
