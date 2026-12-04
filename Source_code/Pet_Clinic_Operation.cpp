@@ -1,5 +1,6 @@
-#include"Pet_Clinic_Operations.h"
+#include"Pet_Clinic_Operation.h"
 #include <iostream>
+#include <string>
 #include<limits>
 
 using namespace std;
@@ -126,9 +127,9 @@ bool ClinicOperations::updatePetRecord()
 	updated.id = id;
 	updated.name = readLine("Enter the pet name:");
 	updated.species = readLine("Enter the species (e.g., cat, dog):");
-	updated.age = readLine("Enter age (year)");
-	updated.gender = readLine("Enter new gender (male,female);");
-	updated.owner = readLine("Enter new owner name;");
+	updated.age = readInt("Enter age (year):");
+	updated.gender = readLine("Enter new gender (male,female):");
+	updated.owner = readLine("Enter new owner name:");
 	updated.phone = readLine("Enter new owner phone :");
 	updated.medicalNote = readLine("enter new medical note :");
 
@@ -206,7 +207,7 @@ bool ClinicOperations::checkInPet()
 		cout << "Error : priority must be between 0 and 2 .\n";
 		return false;
 	}
-	if (waitingQueue.enqueue(id, priority))
+	if (!waitingQueue.enqueue(id, priority))
 	{
 		cout << "Error : waiting queue is full . \n";
 		return false;
@@ -279,7 +280,7 @@ void ClinicOperations::searchPetByName()const
 {
 	string target = readLine("Enter pet name to search (Linear List):");
 	Pet tempArr[MAX_CLINIC_PETS];
-	int n = petList.copyToArray(temparr, MAX_CLINIC_PETS);
+	int n = petList.copyToArray(tempArr, MAX_CLINIC_PETS);
 
 	int matches = 0;
 	for (int i = 0; i < n;i++) 
@@ -314,7 +315,7 @@ void ClinicOperations::sortPetsByName() const
 	{
 		Pet key = arr[i];
 		int j = i - 1;
-		while (j >= 0 && arr[i].name > key.name)
+		while (j >= 0 && arr[j].name > key.name)
 		{
 			arr[j + 1] = arr[j];
 			j--;
@@ -326,7 +327,7 @@ void ClinicOperations::sortPetsByName() const
 	for (int i = 0;i < n;i++)
 	{
 		cout << (i + 1) << "." << arr[i].name << "(ID:" << arr[i].id
-			<< ", Age :" << arr[i].age << "0\n";
+			<< ", Age :" << arr[i].age << ")\n";
 	}
 }
 
@@ -353,18 +354,18 @@ void ClinicOperations::runMenu()
 	int choice = -1;
 	while (choice != 0)
 	{
-		cout << "\n========== VETERINARY CLINIC MANAGEMENT SYSTEM ==========\n";
-		cout << "1.Register New Plane \n";
-		cout << "2.Chick in Pet In Waiting Queue \n";
-		cout << "3.Complete Next Visite (Queue -> Update Record -> stack ) \n";
-		cout << "4.Undo/pop last vidite log (stack) \n";
-		cout << "5.Search Pet By ID (BST)\n";
-		cout << "6.Search Pet by Name (liner search)\n";
-		cout << "7.sort & Display Pets by Name (Insertion Sort)\n";
-		cout << "8.Update Pet Record \n";
-		cout << "9.Delete Pet Record \n";
-		cout << "10.Display System Overview \n";
-		cout << "0.Exit \n";
+		cout << "\n========== VETERINARY CLINIC MENU ==========\n";
+		cout << "1. Register New Pet \n";
+		cout << "2. Check in Pet In Waiting Queue (Priority) \n";
+		cout << "3. Complete Next Visit (Queue -> Update Record -> Stack ) \n";
+		cout << "4. Undo / Pop last visit Log (Stack) \n";
+		cout << "5. Search Pet By ID (BST)\n";
+		cout << "6. Search Pet by Name (Linear Search)\n";
+		cout << "7. sort & Display Pets by Name (Insertion Sort)\n";
+		cout << "8. Update Pet Record \n";
+		cout << "9. Delete Pet Record \n";
+		cout << "10. Display Full System Overview \n";
+		cout << "0. Exit \n";
 
 		choice = readInt("Choose an option : ");
 
