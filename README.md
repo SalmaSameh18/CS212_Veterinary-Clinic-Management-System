@@ -94,7 +94,7 @@ CS212_Veterinary-Clinic-Management-System/
 | `Pet_List.h`, `Pet_List.cpp` | Singly Linked List implementation. |
 | `Pet_Queue.h`, `Pet_Queue.cpp` | Priority Queue implementation. |
 | `Pet_Stack.h`, `Pet_Stack.cpp` | Stack implementation for visit history. |
-| `Pet_Clinic_Operations.h`, `Pet_Clinic_Operation.cpp` | Clinic operations and coordination between data structures. |
+| `Pet_Clinic_Operation.h`, `Pet_Clinic_Operation.cpp` | Clinic operations and coordination between data structures. |
 | `pet_main.h`, `pet_main.cpp` | Main program and menu. |
 
 ## 5. Setup Instructions
