@@ -310,7 +310,7 @@ void ClinicOperations::sortPetsByName() const
 		return;
 	}
 
-	for (int i = 0; i < n;i++)
+	for (int i = 1; i < n;i++)
 	{
 		Pet key = arr[i];
 		int j = i - 1;
