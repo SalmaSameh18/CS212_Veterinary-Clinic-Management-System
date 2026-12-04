@@ -190,7 +190,7 @@ bool ClinicOperations::checkInPet()
 	Pet* pet = petTree.search(id);
 	if (pet == nullptr)
 	{
-		cout << "Error: pet ID " << id << " not found. Register te pet first. \n";
+		cout << "Error: pet ID " << id << " not found. Register to pet first. \n";
 		return false;
 	}
 
@@ -221,7 +221,7 @@ bool ClinicOperations::completeVisit()
 	int nextId;
 	if (!waitingQueue.dequeue(nextId))
 	{
-		cout << "No pets currently waitting in the queue. \n";
+		cout << "No pets currently waiting in the queue. \n";
 		return false;
 	}
 
@@ -233,7 +233,7 @@ bool ClinicOperations::completeVisit()
 	}
 
 	cout << "Treating pet: "<<pet->name<< " (ID: " << pet->id << ", Owner: " << pet->owner << ")\n";
-	string newNote = readLine("Enter visite treatment note:");
+	string newNote = readLine("Enter visit treatment note:");
 	pet->medicalNote = newNote;
 	petList.updatePet(nextId, *pet);
 	petTree.updatePet(nextId, *pet);
@@ -250,7 +250,7 @@ bool ClinicOperations::undoLastVisit()
 	string lastVisit;
 	if (!visitHistory.pop(lastVisit))
 	{
-		cout << "Visit histoy stack is empty. Nothing to undo/pop. \n";
+		cout << "Visit history stack is empty. Nothing to undo/pop. \n";
 		return false;
 	}
 	cout << "popped latest visit log :" << lastVisit << "\n";
@@ -339,7 +339,7 @@ void ClinicOperations::displaySystemOverview()const
 	cout << "Visit Stack Size: " << visitHistory.size() << "\n\n";
 
 	petList.display();
-	cout << "\n BST Inordear:";
+	cout << "\n BST Inorder:";
 	petTree.inorder();
 	cout << "BST Preorder :";
 	petTree.preorder();
