@@ -355,12 +355,12 @@ void ClinicOperations::runMenu()
 	{
 		cout << "\n========== VETERINARY CLINIC MENU ==========\n";
 		cout << "1. Register New Pet \n";
-		cout << "2. Check in Pet In Waiting Queue (Priority) \n";
+		cout << "2. Check In Pet to Waiting Queue (Priority) \n";
 		cout << "3. Complete Next Visit (Queue -> Update Record -> Stack ) \n";
 		cout << "4. Undo / Pop last visit Log (Stack) \n";
-		cout << "5. Search Pet By ID (BST)\n";
+		cout << "5. Search Pet by ID (BST)\n";
 		cout << "6. Search Pet by Name (Linear Search)\n";
-		cout << "7. sort & Display Pets by Name (Insertion Sort)\n";
+		cout << "7. Sort & Display Pets by Name (Insertion Sort)\n";
 		cout << "8. Update Pet Record \n";
 		cout << "9. Delete Pet Record \n";
 		cout << "10. Display Full System Overview \n";
