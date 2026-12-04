@@ -79,7 +79,7 @@ CS212_Veterinary-Clinic-Management-System/
     ├── Pet_Queue.cpp
     ├── Pet_Stack.h
     ├── Pet_Stack.cpp
-    ├── Pet_Clinic_Operations.h
+    ├── Pet_Clinic_Operation.h
     ├── Pet_Clinic_Operation.cpp
     ├── pet_main.h
     └── pet_main.cpp
