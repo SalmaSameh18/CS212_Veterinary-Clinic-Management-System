@@ -5,8 +5,7 @@
 
 using namespace std;
 
-ClinicOperations :: ClinicOperations (PetList&list ,PetBST & tree, 
-	                                  PetQueue& queue, VisitStack& history )
+ClinicOperations :: ClinicOperations (PetList&list ,PetBST & tree, PetQueue& queue, VisitStack& history )
 	: petList(list), petTree(tree), waitingQueue(queue), visitHistory(history)
 {
 }
