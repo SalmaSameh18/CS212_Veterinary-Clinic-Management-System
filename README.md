@@ -179,17 +179,17 @@ After running the application, the main menu appears:
 
 ```text
 ========== VETERINARY CLINIC MENU ==========
-1. Register New Pet
-2. Check In Pet to Waiting Queue (Priority)
-3. Complete Next Visit
-4. Remove Last Visit Log
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
 5. Search Pet by ID (BST)
 6. Search Pet by Name (Linear Search)
 7. Sort & Display Pets by Name (Insertion Sort)
-8. Update Pet Record
-9. Delete Pet Record
-10. Display Full System Overview
-0. Exit
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
 ```
 
 Enter the number of the operation you want to perform, then follow the instructions displayed by the program.
