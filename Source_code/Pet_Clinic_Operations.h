@@ -4,7 +4,7 @@
 #include <string>
 #include "Pet.h"
 #include "Pet_List.h"
-#include"Pet_BST.h"
+#include"pet_BST.h"
 #include"Pet_Queue.h"
 #include"Pet_Stack.h"
 
@@ -35,14 +35,14 @@ public:
 	bool deletePetRecord();
 	bool checkInPet();
 	bool completeVisit();
-	bool sortPetsByName() const;
+	void sortPetsByName() const;
 
 	bool undoLastVisit();
-	bool searchPetById()const;
-	bool searchPetByName()const;
-	bool displaySystemOverview()const;
+	void searchPetById()const;
+	void searchPetByName()const;
+	void displaySystemOverview()const;
 	void runMenu();
 
 
 };
-#endif // Pet_Clinic_Operation_H
+#endif 
