@@ -1,5 +1,5 @@
-#ifndef Pet_Clinic_Operation_H
-#define Pet_Clinic_Operation_H
+#ifndef Pet_Clinic_Operations_H
+#define Pet_Clinic_Operations_H
 
 #include <string>
 #include "Pet.h"
@@ -10,7 +10,7 @@
 
 using namespace std;
 
-class Clinicoperations 
+class ClinicOperations
 {
 private:
 
@@ -22,11 +22,11 @@ private:
 	VisitStack& visitHistory;
 
 	int readInt(const string& prompt) const;
-	string readline(const string& prompt) const;
+	string readLine(const string& prompt) const;
 
 public:
-	Clinicoperations(PetList& list, PetBST&tree, PetQueue& queue, VisitStack& history);
-	  
+	ClinicOperations(PetList& list, PetBST& tree, PetQueue& queue, VisitStack& history);
+
 	bool validatePetID(int id) const;
 	bool validatePetInput(const Pet& p) const;
 
@@ -38,8 +38,8 @@ public:
 	bool sortPetsByName() const;
 
 	bool undoLastVisit();
-	bool searchById()const;
-	bool searchByName()const;
+	bool searchPetById()const;
+	bool searchPetByName()const;
 	bool displaySystemOverview()const;
 	void runMenu();
 
