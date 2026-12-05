@@ -1,65 +1,66 @@
+# Veterinary Clinic Management System
 
-<h1 align="center">Veterinary Clinic Management System</h1>
+**CS212 – Data Structures | Project Idea #17**  
+**Misr University for Science and Technology (MUST) – Faculty of Information Technology**
 
-<p align="center">
-  <strong>CS212 – Data Structures | Project Idea #17</strong><br>
-  <strong>Misr University for Science & Technology (MUST)</strong><br>
-  College of Information Technology
-</p>
-
-<p align="center">
-  <strong>Academic Year:</strong> Fall 2026–2027<br>
-  <strong>Practical Section:</strong> 7182<br>
-  <strong>Team:</strong> 17
-</p>
+| Course / Project Info | Details |
+| :--- | :--- |
+| **Academic Year** | Fall 2026–2027 |
+| **Practical Section** | 7182 |
+| **Team** | 17 |
 
 ---
 
 ## 1. Project Overview
 
-The **Veterinary Clinic Management System** is a console-based C++ application designed to help manage pet records and organize veterinary clinic operations.
+The **Veterinary Clinic Management System** is a console-based C++ application that helps a veterinary clinic manage pet records and organize its daily work. Users can register pets, check pets in for visits, manage the waiting queue by priority, complete visits, search, sort, update, and delete pet records, and view the visit history.
 
-The system allows users to register pets, check pets in for visits, manage the waiting queue according to priority, complete visits, search and update pet records, delete records, and view visit history.
+All data structures in the project are implemented manually by the team.
 
-The project uses manually implemented data structures to organize and manage the clinic's data.
+---
 
 ## 2. Main Features
 
-| Feature | Description |
-|---|---|
-| **Register New Pet** | Add a new pet with its information and a unique ID. |
-| **Check In Pet** | Add a registered pet to the waiting queue with a priority level. |
-| **Complete Next Visit** | Process the next pet in the priority queue, update its medical note, and save the visit in the history. |
-| **Remove Last Visit Log** | Remove the most recent visit from the visit history. |
-| **Search Pet by ID** | Find a pet using its unique ID through the Binary Search Tree. |
-| **Search Pet by Name** | Find pets by name using Linear Search. |
-| **Sort Pets by Name** | Display pets alphabetically using Insertion Sort. Sorting is performed on a copy of the records. |
-| **Update Pet Record** | Modify a pet's stored information. |
-| **Delete Pet Record** | Remove a pet's record. |
-| **Display System Overview** | Display the available pet records and system information. |
+| # | Feature | Description |
+| :---: | :--- | :--- |
+| **1** | **Register New Pet** | Add a new pet with its information and a unique positive ID. |
+| **2** | **Check In Pet** | Add a registered pet to the waiting queue with a priority level. |
+| **3** | **Complete Next Visit** | Take the next pet from the priority queue, update its medical note, and save the visit in the history. |
+| **4** | **Undo / Pop Last Visit Log** | Remove and show the most recent visit from the visit history. |
+| **5** | **Search Pet by ID** | Find a pet by its unique ID using the Binary Search Tree. |
+| **6** | **Search Pet by Name** | Find all pets with a given name using Linear Search. |
+| **7** | **Sort Pets by Name** | Display the pets alphabetically using Insertion Sort. Sorting is done on a copy of the records. |
+| **8** | **Update Pet Record** | Change every field of a pet's record except its ID. |
+| **9** | **Delete Pet Record** | Remove a pet's record from the list and the BST, and from the waiting queue if it is waiting. |
+| **10** | **Display System Overview** | Display the sizes of all structures, all pet records, the BST inorder and preorder traversals, the waiting queue, and the visit history. |
+| **0** | **Exit** | Close the program safely. |
 
 ### Priority Levels
 
 | Priority Value | Priority Level |
-|:---:|---|
-| `0` | Normal |
-| `1` | Urgent |
-| `2` | Emergency |
+| :---: | :--- |
+| **0** | Normal |
+| **1** | Urgent |
+| **2** | Emergency |
 
-Pets with higher priority values are served before pets with lower priority values. Pets with the same priority are served in FIFO order.
+> Pets with a higher priority value are served first. Pets with the same priority are served in arrival order (FIFO).
+
+---
 
 ## 3. Data Structures and Algorithms
 
 | Data Structure / Algorithm | Class / Implementation | Purpose |
-|---|---|---|
-| Singly Linked List | `PetList` | Store and manage pet records. |
-| Binary Search Tree (BST) | `PetBST` | Search for pets using their IDs. |
-| Priority Queue | `PetQueue` | Organize waiting pets according to priority. |
-| Stack | `VisitStack` | Store and manage recent visit history. |
-| Linear Search | Search by name | Find pets by their names. |
-| Insertion Sort | Sort by name | Display pet records alphabetically. |
+| :--- | :--- | :--- |
+| **Singly Linked List** | `PetList` | Store and manage all pet records. |
+| **Binary Search Tree (BST)** | `PetBST` | Find pets quickly by their ID. |
+| **Priority Queue (array-based)** | `PetQueue` | Order the waiting pets by priority. |
+| **Stack (array-based)** | `VisitStack` | Keep the history of completed visits (newest first). |
+| **Linear Search** | `searchPetByName()` | Find pets by their names. |
+| **Insertion Sort** | `sortPetsByName()` | Display pet records alphabetically. |
 
-The data structures are implemented manually using arrays and pointers rather than ready-made STL containers such as `std::stack`, `std::queue`, `std::list`, or `std::map`.
+The data structures are implemented manually using arrays and pointers. The project does not use ready-made STL containers such as `std::stack`, `std::queue`, `std::list`, or `std::map`.
+
+---
 
 ## 4. Project Structure
 
@@ -88,47 +89,40 @@ CS212_Veterinary-Clinic-Management-System/
 ### File Descriptions
 
 | File | Description |
-|---|---|
-| `Pet.h` | Contains the `Pet` structure and pet information. |
+| :--- | :--- |
+| `Pet.h` | The `Pet` structure (pet information). |
 | `pet_BST.h`, `Pet_BST.cpp` | Binary Search Tree implementation. |
 | `Pet_List.h`, `Pet_List.cpp` | Singly Linked List implementation. |
 | `Pet_Queue.h`, `Pet_Queue.cpp` | Priority Queue implementation. |
-| `Pet_Stack.h`, `Pet_Stack.cpp` | Stack implementation for visit history. |
-| `Pet_Clinic_Operation.h`, `Pet_Clinic_Operation.cpp` | Clinic operations and coordination between data structures. |
-| `pet_main.h`, `pet_main.cpp` | Main program and menu. |
+| `Pet_Stack.h`, `Pet_Stack.cpp` | Stack implementation for the visit history. |
+| `Pet_Clinic_Operation.h`, `Pet_Clinic_Operation.cpp` | Clinic operations, input validation, searching, sorting, the menu, and coordination between the data structures. |
+| `pet_main.h`, `pet_main.cpp` | Program entry point: creates the data structures and starts the menu. |
+
+---
 
 ## 5. Setup Instructions
 
 ### Requirements
-
-- A C++ compiler that supports **C++17**.
-- **Git** to clone the repository.
-- A terminal or command prompt.
+* A C++ compiler that supports C++17 (for example `g++`).
+* Git, to clone the repository.
+* A terminal or command prompt.
 
 ### Clone the Repository
 
 ```bash
 git clone https://github.com/SalmaSameh18/CS212_Veterinary-Clinic-Management-System.git
-```
-
-Move into the project folder:
-
-```bash
 cd CS212_Veterinary-Clinic-Management-System
 ```
 
 ### Install a C++ Compiler
 
-- **Windows:** Install MinGW-w64 or use a C++ environment that includes `g++`.
-- **Linux (Ubuntu/Debian):**
-
+* **Windows:** Install MinGW-w64, or use any C++ environment that includes `g++`.
+* **Linux (Ubuntu/Debian):**
   ```bash
   sudo apt update
   sudo apt install g++
   ```
-
-- **macOS:**
-
+* **macOS:**
   ```bash
   xcode-select --install
   ```
@@ -139,23 +133,25 @@ Check that the compiler is installed:
 g++ --version
 ```
 
-Move into the source-code directory:
+---
+
+## 6. Compilation and Execution
+
+First move into the `Source_code` folder:
 
 ```bash
 cd Source_code
 ```
 
-## 6. Compilation and Execution
-
-Run the compilation command from inside the `Source_code` directory.
-
 ### Windows
 
-```bash
-g++ -std=c++17 -Wall -Wextra pet_main.cpp Pet_List.cpp Pet_BST.cpp Pet_Queue.cpp Pet_Stack.cpp Pet_Clinic_Operation.cpp -o clinic_app.exe; if ($?) { .\clinic_app.exe }
+Compile:
+
+```powershell
+g++ -std=c++17 -Wall -Wextra pet_main.cpp Pet_List.cpp Pet_BST.cpp Pet_Queue.cpp Pet_Stack.cpp Pet_Clinic_Operation.cpp -o clinic_app.exe
 ```
 
-Run the application:
+Run:
 
 ```powershell
 .\clinic_app.exe
@@ -163,81 +159,89 @@ Run the application:
 
 ### Linux / macOS
 
+Compile:
+
 ```bash
-g++ -std=c++17 -Wall -Wextra pet_main.cpp Pet_List.cpp Pet_BST.cpp Pet_Queue.cpp Pet_Stack.cpp Pet_Clinic_Operation.cpp -o clinic_app.exe; if ($?) { .\clinic_app.exe }
+g++ -std=c++17 -Wall -Wextra pet_main.cpp Pet_List.cpp Pet_BST.cpp Pet_Queue.cpp Pet_Stack.cpp Pet_Clinic_Operation.cpp -o clinic_app
 ```
 
-Run the application:
+Run:
 
 ```bash
 ./clinic_app
 ```
 
+---
+
 ## 7. How to Use the Program
 
-After running the application, the main menu appears:
+After the program starts, the main menu appears:
 
 ```text
 ========== VETERINARY CLINIC MENU ==========
-1. Register New Pet 
-2. Check In Pet to Waiting Queue (Priority) 
-3. Complete Next Visit (Queue -> Update Record -> Stack ) 
-4. Undo / Pop last visit Log (Stack) 
+1. Register New Pet
+2. Check In Pet to Waiting Queue (Priority)
+3. Complete Next Visit (Queue -> Update Record -> Stack )
+4. Undo / Pop last visit Log (Stack)
 5. Search Pet by ID (BST)
 6. Search Pet by Name (Linear Search)
 7. Sort & Display Pets by Name (Insertion Sort)
-8. Update Pet Record 
-9. Delete Pet Record 
-10. Display Full System Overview 
-0. Exit 
+8. Update Pet Record
+9. Delete Pet Record
+10. Display Full System Overview
+0. Exit
 ```
 
-Enter the number of the operation you want to perform, then follow the instructions displayed by the program.
+Type the number of the operation you want, then follow the instructions shown by the program. The menu appears again after every operation until you choose `0`.
 
 ### Example Usage
 
-| Step | Operation | Description |
-|:---:|---|---|
-| 1 | Register New Pet | Enter the pet's information and assign a unique ID. |
-| 2 | Check In Pet | Enter the pet ID and select its priority. |
-| 3 | Complete Next Visit | Process the next pet in the waiting queue. |
-| 4 | Search Pet | Search for a pet using its ID or name. |
-| 5 | Sort Pets | Display pet records in alphabetical order. |
+| Step | Operation | What to do |
+| :---: | :--- | :--- |
+| **1** | **Register New Pet (1)** | Enter the pet's information and a unique ID. |
+| **2** | **Check In Pet (2)** | Enter the pet ID and choose its priority (`0`, `1`, or `2`). |
+| **3** | **Complete Next Visit (3)** | The pet with the highest priority is treated; enter the treatment note. |
+| **4** | **Search Pet (5 or 6)** | Search for a pet by its ID or by its name. |
+| **5** | **Sort Pets (7)** | Display all pet records in alphabetical order. |
+| **6** | **System Overview (10)** | Check the state of all data structures. |
+
+---
 
 ## 8. Input Validation
 
-The system includes input validation to help prevent invalid data and operations:
+* Pet IDs must be greater than zero and unique.
+* Pet name, species, and owner name must not be empty.
+* Pet age must not be negative.
+* Only registered pets can be checked in.
+* The priority must be `0`, `1`, or `2`.
+* A pet cannot be in the waiting queue more than once at the same time.
+* Non-numeric input where a number is expected is rejected, and the user is asked again.
+* Operations on empty data structures show a clear message instead of failing.
+* The system supports a maximum of 100 pet records.
 
-- Pet IDs must be greater than zero and unique.
-- Required text fields must not be empty.
-- Pet age must not be negative.
-- Only registered pets can be checked in.
-- A pet cannot be added to the waiting queue more than once at the same time.
-- Invalid numeric input is handled.
-- Operations on empty data structures are checked.
-- The system supports a maximum of **100 pet records**.
+---
 
 ## 9. Limitations
 
-- The system has a fixed maximum capacity of 100 pet records.
-- The waiting queue and visit-history stack have fixed capacities.
-- Data is stored in memory and is not saved permanently after the program closes.
-- The Binary Search Tree is not self-balancing.
-- Priority values are expected to follow the defined levels: 0, 1, and 2.
-- If the visit-history stack is full, a completed visit may not be saved in the history.
+* The system has a fixed maximum capacity of 100 pet records.
+* The waiting queue and the visit-history stack have fixed capacities (100 entries each).
+* Data is stored in memory only and is lost when the program closes.
+* The Binary Search Tree is not self-balancing, so IDs entered in increasing order make searching by ID slower.
+* If the visit-history stack is full, a completed visit is not saved in the history.
+* Undoing a visit log does not restore the previous medical note.
+
+---
 
 ## 10. Team Members and Responsibilities
 
 | No. | Team Member | Student ID | Responsibility |
-|:---:|---|:---:|---|
-| 1 | Salma Sameh Ahmed | `200067927` | `PetBST` and search by ID. |
-| 2 | Malak Sherif Abdelaziz | `200076464` | `PetList` and `Pet.h`. |
-| 3 | Dalia Mahmoud Muhyi | `200069159` | `PetQueue` and check-in operations. |
-| 4 | Nagwa Hossam Khalil | `200068520` | `VisitStack` and visit history. |
-| 5 | Arwa Tamer Mohamed | `200067685` | `ClinicOperations`, validation, sorting, and integration. |
+| :---: | :--- | :---: | :--- |
+| **1** | Malak Sherif Abdelaziz | 200076464 | `PetList` and `Pet.h`. |
+| **2** | Salma Sameh Ahmed | 200067927 | `PetBST` and search by ID. |
+| **3** | Dalia Mahmoud Muhyi | 200069159 | `PetQueue` and check-in operations. |
+| **4** | Nagwa Hossam Khalil | 200068520 | `VisitStack` and visit history. |
+| **5** | Arwa Tamer Mohamed | 200067685 | `ClinicOperations`, validation, searching, sorting, the menu, and integration. |
 
 ---
 
-<p align="center">
-  <strong>CS212 – Data Structures Project</strong>
-</p>
+*CS212 – Data Structures Project*
