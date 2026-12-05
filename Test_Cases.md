@@ -54,9 +54,9 @@ Tests were run from the main menu of the final program in the documented order. 
 
 | Test ID | Option | Scenario | Input Data | Expected Output / Result | Actual Output / Result | Status |
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
-| **TC-24** | `5` | Search existing Pet ID in BST | ID: `102` | `Found -> ID: 102 \| Name: Mohsen \| Species: Turtle \| Age: 5 \| Owner: Mostafa \| Note: Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | Note: Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | Pass ✅ |
+| **TC-24** | `5` | Search existing Pet ID in BST | ID: `102` | `Found -> ID: 102 \| Name: Mohsen \| Species: Turtle \| Age: 5 \| Owner: Mostafa \| Note: Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | `Found -> ID: 102 \| Name: Mohsen \| Species: Turtle \| Age: 5 \| Owner: Mostafa \| Note: Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | Pass ✅ |
 | **TC-25** | `5` | Search non-existent Pet ID in BST | ID: `1` | `No pet found with ID 1.` | `No pet found with ID 1.` | Pass ✅ |
-| **TC-26** | `6` | Search existing Pet Name (Linear Search) | Name: `Liza` | `Match -> ID: 107 \| Name: Liza \| Age: 1 \| Owner: Liza` | Owner: Liza` | Pass ✅ |
+| **TC-26** | `6` | Search existing Pet Name (Linear Search) | Name: `Liza` | `Match -> ID: 107 \| Name: Liza \| Age: 1 \| Owner: Liza` | `Match -> ID: 107 \| Name: Liza \| Age: 1 \| Owner: Liza` | Pass ✅ |
 | **TC-27** | `6` | Search non-existent Pet Name | Name: `Asya` | `No pet found with name "Asya".` | `No pet found with name "Asya".` | Pass ✅ |
 | **TC-28** | `7` | Sort & display all pets by name (Insertion Sort) | Option `7` | Displays all 9 pets (`Cleo`, `Coco`, `Joy`, `Lili`, `Liza`, `Meme`, `Mohsen`, `Tom`, `Zico`) sorted alphabetically by name with ID and Age. | `1. Cleo (ID: 106, Age: 2)` … `9. Zico (ID: 108, Age: 2)`: all 9 pets in alphabetical order | Pass ✅ |
 
