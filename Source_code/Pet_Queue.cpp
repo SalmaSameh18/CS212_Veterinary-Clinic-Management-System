@@ -109,7 +109,7 @@ void PetQueue::display() const
         return;
     }
 
-    cout << "Waiting Queue(Front->Rear): ";
+    cout << "Waiting Queue(Front -> Rear): ";
 
     for (int i = 0; i < count; i++)
     {
