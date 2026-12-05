@@ -6,7 +6,6 @@
 **Course:** CS212 -- Data Structures\
 **Practical Section:** 7182\
 **Team:** 17\
-**Test basis:** Project Documentation, Section 13 (pages 49--52)\
 **Overall result:** 37/37 test cases passed (100%)
 
 ### Test Method
