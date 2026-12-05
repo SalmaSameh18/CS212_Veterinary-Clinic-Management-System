@@ -1,246 +1,111 @@
 # CS212 -- Veterinary Clinic Management System
 
-## Test Cases
+## Test Cases (TC-01 to TC-37)
 
+**Project:** Veterinary Clinic Management System\
 **Course:** CS212 -- Data Structures\
+**Practical Section:** 7182\
 **Team:** 17\
-**Overall Result:** **37/37 Test Cases Passed (100%)**
+**Overall result:** 37/37 test cases passed (100%)✅
 
-> **Status Legend:** ✅ PASS = Test passed successfully.
+### Test Method
 
-## 1. Register New Pet --- Option 1
+Tests were run from the main menu of the final program in the documented
+order. Some tests depend on data or changes created by earlier tests.
+Priority levels are: `0 = normal`, `1 = urgent`, `2 = emergency`.
 
-### Valid Registrations (TC-01 to TC-09)
+## 1. Register New Pet (Option 1)
 
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------------
-  TC           ID Name     Species       Age Gender   Owner     Phone         Medical Note  Expected   Actual Result                                       Status
-                                                                                            Result                                                         
-  ------- ------- -------- --------- ------- -------- --------- ------------- ------------- ---------- --------------------------------------------------- --------
-  TC-01       100 Joy      Dog             1 Male     Karma     01020056565   Nail trimming Saved in   `Pet "Joy" (ID: 100) registered successfully.`      ✅ PASS
-                                                                              and ear       Linked                                                         
-                                                                              cleaning      List and                                                       
-                                                                                            BST                                                            
+| Test ID | Scenario | Input Data | Expected Output / Result | Status |
+| ----- | ----- | ----- | ----- | ----- |
+| **TC-01** | Register valid pet #100 | ID: `100`, Name: `Joy`, Species: `Dog`, Age: `1`, Gender: `Male`, Owner: `Karma`, Phone: `01020056565`, Note: `Nail trimming and ear cleaning` | `Pet "Joy" (ID: 100) registered successfully.` | Pass ✅ |
+| **TC-02** | Register valid pet #101 | ID: `101`, Name: `Meme`, Species: `Cat`, Age: `2`, Gender: `Female`, Owner: `Lucy`, Phone: `01000000005`, Note: `Annual checkup and rabies vaccination` | `Pet "Meme" (ID: 101) registered successfully.` | Pass ✅ |
+| **TC-03** | Register valid pet #102 | ID: `102`, Name: `Mohsen`, Species: `Turtle`, Age: `5`, Gender: `Male`, Owner: `Mostafa`, Phone: `01076453879`, Note: `Deep wound bleeding on head` | `Pet "Mohsen" (ID: 102) registered successfully.` | Pass ✅ |
+| **TC-04** | Register valid pet #103 | ID: `103`, Name: `Tom`, Species: `Cat`, Age: `3`, Gender: `Male`, Owner: `Gamal`, Phone: `01056464646`, Note: `Difficulty breathing and high fever` | `Pet "Tom" (ID: 103) registered successfully.` | Pass ✅ |
+| **TC-05** | Register valid pet #104 | ID: `104`, Name: `Lili`, Species: `Cat`, Age: `2`, Gender: `Female`, Owner: `Lina`, Phone: `01098763524`, Note: `checkup` | `Pet "Lili" (ID: 104) registered successfully.` | Pass ✅ |
+| **TC-06** | Register valid pet #105 | ID: `105`, Name: `Coco`, Species: `Rabbit`, Age: `1`, Gender: `Female`, Owner: `Bela`, Phone: `01087654567`, Note: `checkup` | `Pet "Coco" (ID: 105) registered successfully.` | Pass ✅ |
+| **TC-07** | Register valid pet #106 | ID: `106`, Name: `Cleo`, Species: `Turtle`, Age: `2`, Gender: `Male`, Owner: `Khadija`, Phone: `01065476856`, Note: `checkup` | `Pet "Cleo" (ID: 106) registered successfully.` | Pass ✅ |
+| **TC-08** | Register valid pet #107 | ID: `107`, Name: `Liza`, Species: `Cat`, Age: `1`, Gender: `Female`, Owner: `Liza`, Phone: `01087654367`, Note: `Checkup` | `Pet "Liza" (ID: 107) registered successfully.` | Pass ✅ |
+| **TC-09** | Register valid pet #108 | ID: `108`, Name: `Zico`, Species: `Cat`, Age: `2`, Gender: `Male`, Owner: `Zeyad`, Phone: `01093421321`, Note: `checkup` | `Pet "Zico" (ID: 108) registered successfully.` | Pass ✅ |
+| **TC-10** | Duplicate Pet ID | ID: `102` (already registered) | `Error: A pet with ID 102 already exists.` | Pass ✅ |
+| **TC-11** | Non-positive Pet ID | ID: `-1` | `Error: ID must be greater than 0.` | Pass ✅ |
+| **TC-12** | Negative Pet Age | ID: `109`, Name: `Zico`, Species: `Dog`, Age: `-2`, Gender: `Male`, Owner: `Zico`, Phone: `01098765432`, Note: `Checkup` | `Error: Pet age cannot be negative.` | Pass ✅ |
+| **TC-13** | EOF / Invalid Age stream | ID: `200`, Name: `^Z`, Age: EOF | `Invalid input. Please enter a valid integer.` | Pass ✅ |
 
-  TC-02       101 Meme     Cat             2 Female   Lucy      01000000005   Annual        Saved in   `Pet "Meme" (ID: 101) registered successfully.`     ✅ PASS
-                                                                              checkup and   Linked                                                         
-                                                                              rabies        List and                                                       
-                                                                              vaccination   BST                                                            
+## 2. Check In Pet to Waiting Queue — Priority (Option 2)
 
-  TC-03       102 Mohsen   Turtle          5 Male     Mostafa   01076453879   Deep wound    Saved in   `Pet "Mohsen" (ID: 102) registered successfully.`   ✅ PASS
-                                                                              bleeding on   Linked                                                         
-                                                                              head          List and                                                       
-                                                                                            BST                                                            
+| Test ID | Scenario | Input Data | Expected Output / Result | Status |
+| ----- | ----- | ----- | ----- | ----- |
+| **TC-14** | Check in with normal priority (`0`) | Pet ID: `101`, Priority: `0` | `Checked in Meme (ID: 101) with priority 0.` | Pass ✅ |
+| **TC-15** | Check in with urgent priority (`1`) | Pet ID: `103`, Priority: `1` | `Checked in Tom (ID: 103) with priority 1.` | Pass ✅ |
+| **TC-16** | Check in with emergency priority (`2`) | Pet ID: `102`, Priority: `2` | `Checked in Mohsen (ID: 102) with priority 2.` | Pass ✅ |
+| **TC-17** | Unregistered Pet ID | Pet ID: `109` | `Error: Pet ID 109 not found. Register the pet first.` | Pass ✅ |
+| **TC-18** | Priority above upper bound | Pet ID: `105`, Priority: `99` | `Error: Priority must be between 0 and 2.` | Pass ✅ |
+| **TC-19** | Priority below lower bound | Pet ID: `105`, Priority: `-6` | `Error: Priority must be between 0 and 2.` | Pass ✅ |
 
-  TC-04       103 Tom      Cat             3 Male     Gamal     01056464646   Difficulty    Saved in   `Pet "Tom" (ID: 103) registered successfully.`      ✅ PASS
-                                                                              breathing and Linked                                                         
-                                                                              high fever    List and                                                       
-                                                                                            BST                                                            
+## 3. Complete Next Visit & Undo / Pop Last Visit Log (Options 3 & 4)
 
-  TC-05       104 Lili     Cat             2 Female   Lina      01098763524   checkup       Saved in   `Pet "Lili" (ID: 104) registered successfully.`     ✅ PASS
-                                                                                            Linked                                                         
-                                                                                            List and                                                       
-                                                                                            BST                                                            
+| Test ID | Option | Scenario | Input Data | Expected Output / Result | Status |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| **TC-20** | `3` | Complete visit when queue is empty | Option `3` (empty queue) | `No pets currently waiting in the queue.` | Pass ✅ |
+| **TC-21** | `3` | Complete next visit and update record/stack | Option `3`, Note: `Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | `Treating Pet: Mohsen (ID: 102, Owner: Mostafa)` then `Visit completed, medical note updated, and visit logged to stack.` | Pass ✅ |
+| **TC-22** | `4` | Pop latest visit log from stack | Option `4` | `Popped latest visit log: Pet #102 (Mohsen) - Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | Pass ✅ |
+| **TC-23** | `4` | Undo/pop when visit stack is empty | Option `4` (empty stack) | `Visit history stack is empty. Nothing to undo/pop.` | Pass ✅ |
 
-  TC-06       105 Coco     Rabbit          1 Female   Bela      01087654567   checkup       Saved in   `Pet "Coco" (ID: 105) registered successfully.`     ✅ PASS
-                                                                                            Linked                                                         
-                                                                                            List and                                                       
-                                                                                            BST                                                            
+## 4. Search & Sort Operations (Options 5, 6 & 7)
 
-  TC-07       106 Cleo     Turtle          2 Male     Khadija   01065476856   checkup       Saved in   `Pet "Cleo" (ID: 106) registered successfully.`     ✅ PASS
-                                                                                            Linked                                                         
-                                                                                            List and                                                       
-                                                                                            BST                                                            
+| Test ID | Option | Scenario | Input Data | Expected Output / Result | Status |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| **TC-24** | `5` | Search existing Pet ID in BST | ID: `102` | `Found -> ID: 102 \| Name: Mohsen \| Species: Turtle \| Age: 5 \| Owner: Mostafa \| Note: Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment` | Pass ✅ |
+| **TC-25** | `5` | Search non-existent Pet ID in BST | ID: `1` | `No pet found with ID 1.` | Pass ✅ |
+| **TC-26** | `6` | Search existing Pet Name (Linear Search) | Name: `Liza` | `Match -> ID: 107 \| Name: Liza \| Age: 1 \| Owner: Liza` | Pass ✅ |
+| **TC-27** | `6` | Search non-existent Pet Name | Name: `Asya` | `No pet found with name "Asya".` | Pass ✅ |
+| **TC-28** | `7` | Sort & display all pets by name (Insertion Sort) | Option `7` | Displays all 9 pets (`Cleo`, `Coco`, `Joy`, `Lili`, `Liza`, `Meme`, `Mohsen`, `Tom`, `Zico`) sorted alphabetically by name with ID and Age. | Pass ✅ |
 
-  TC-08       107 Liza     Cat             1 Female   Liza      01087654367   Checkup       Saved in   `Pet "Liza" (ID: 107) registered successfully.`     ✅ PASS
-                                                                                            Linked                                                         
-                                                                                            List and                                                       
-                                                                                            BST                                                            
+## 5. Update & Delete Pet Records (Options 8 & 9)
 
-  TC-09       108 Zico     Cat             2 Male     Zeyad     01093421321   checkup       Saved in   `Pet "Zico" (ID: 108) registered successfully.`     ✅ PASS
-                                                                                            Linked                                                         
-                                                                                            List and                                                       
-                                                                                            BST                                                            
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Test ID | Option | Scenario | Input Data | Expected Output / Result | Status |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| **TC-29** | `8` | Update existing pet record | ID: `102`, Name: `Mohsen`, Species: `Turtle`, Age: `1`, Gender: `Male`, Owner: `Mostafa`, Phone: `01098765432`, Note: `Deep wound bleeding on head` | `Pet ID 102 updated in both Linked List and BST.` | Pass ✅ |
+| **TC-30** | `9` | Delete existing pet record | ID: `108` | `Pet ID 108 deleted from records.` | Pass ✅ |
+| **TC-31** | `9` | Delete non-existent pet record | ID: `109` | `Error: Pet with ID 109 was not found.` | Pass ✅ |
 
-### Invalid Registrations (TC-10 to TC-13)
+## 6. Display Full System Overview, Capacity & Menu Controls (Options 10 & 0)
 
-  ---------------------------------------------------------------------------------------------------------------
-  TC          Scenario    Input          Expected    Actual Result                                    Status
-                                         Result                                                       
-  ----------- ----------- -------------- ----------- ------------------------------------------------ -----------
-  TC-10       Duplicate   ID 102         Rejected    `Error: A pet with ID 102 already exists.`       ✅ PASS
-              pet ID      (already used) before                                                       
-                                         asking for                                                   
-                                         other                                                        
-                                         fields                                                       
+| Test ID | Option | Scenario | Input Data | Expected Output / Result | Status |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| **TC-32** | `10` | Display populated system overview | Option `10` | Shows Linked List Size: `8`, BST Size: `8`, Waiting Queue Size: `2`, Visit Stack Size: `0`, records `100`–`107`, BST Inorder/Preorder traversals, Queue `[ID: 103, P:1] -> [ID: 101, P:0]`, and empty stack message. | Pass ✅ |
+| **TC-33** | `10` | Display empty system overview | Option `10` (empty structures) | Shows sizes `0` across Linked List, BST, Waiting Queue, and Visit Stack, with empty messages for each structure. | Pass ✅ |
+| **TC-34** | — | Visit stack at max capacity | Repeated visits up to `Max` (`#100 (Max) - Visit note #11` down to `#1`) | Stack retains entries up to maximum capacity (`Max`) in LIFO order. | Pass ✅ |
+| **TC-35** | Menu | Non-numeric menu input | Option: `abs` | `Invalid input. Please enter a valid integer.` | Pass ✅ |
+| **TC-36** | Menu | Out-of-range menu option | Option: `19` | `Invalid menu option. Try again.` | Pass ✅ |
+| **TC-37** | `0` | Exit system cleanly | Option: `0` | `Exiting system. Goodbye!` | Pass ✅ |
 
-  TC-11       ID not      ID -1          Rejected    `Error: ID must be greater than 0.`              ✅ PASS
-              positive                                                                                
-
-  TC-12       Negative    ID 109, age -2 Rejected;   `Error: Pet age cannot be negative.`             ✅ PASS
-              age                        nothing                                                      
-                                         saved                                                        
-
-  TC-13       End of      ID 200, then   No crash;   Species/age prompts skipped;                     ✅ PASS
-              input       Ctrl+Z during  asks for    `Invalid input. Please enter a valid integer.`   
-              (Ctrl+Z)    registration   valid       printed; no crash                                
-                                         integer                                                      
-  ---------------------------------------------------------------------------------------------------------------
-
-## 2. Check In Pet to Waiting Queue --- Option 2
-
-  ------------------------------------------------------------------------------------------------------------------------
-  TC          Scenario       Input       Expected     Actual Result                                            Status
-                                         Result                                                                
-  ----------- -------------- ----------- ------------ -------------------------------------------------------- -----------
-  TC-14       Normal         ID 101,     Added with   `Checked in Meme (ID: 101) with priority 0.`             ✅ PASS
-              priority       priority 0  normal                                                                
-                                         priority                                                              
-
-  TC-15       Urgent         ID 103,     Placed ahead `Checked in Tom (ID: 103) with priority 1.`              ✅ PASS
-              priority       priority 1  of                                                                    
-                                         priority-0                                                            
-                                         pet                                                                   
-
-  TC-16       Emergency      ID 102,     Added at     `Checked in Mohsen (ID: 102) with priority 2.`           ✅ PASS
-              priority       priority 2  front of                                                              
-                                         queue                                                                 
-
-  TC-17       Unregistered   ID 109      Rejected     `Error: Pet ID 109 not found. Register the pet first.`   ✅ PASS
-              pet                                                                                              
-
-  TC-18       Priority too   ID 105,     Rejected;    `Error: Priority must be between 0 and 2.`               ✅ PASS
-              high           priority 99 queue                                                                 
-                                         unchanged                                                             
-
-  TC-19       Priority too   ID 105,     Rejected;    `Error: Priority must be between 0 and 2.`               ✅ PASS
-              low            priority -6 queue                                                                 
-                                         unchanged                                                             
-  ------------------------------------------------------------------------------------------------------------------------
-
-## 3. Complete Visit and Visit Log Stack --- Options 3 & 4
-
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  TC          Scenario           Input        Expected    Actual Result                                                                                                                         Status
-                                              Result                                                                                                                                            
-  ----------- ------------------ ------------ ----------- ------------------------------------------------------------------------------------------------------------------------------------- -----------
-  TC-20       Empty waiting      Option 3     Message     `No pets currently waiting in the queue.`                                                                                             ✅ PASS
-              queue              before any   shown; no                                                                                                                                         
-                                 check-in     crash                                                                                                                                             
-
-  TC-21       Complete           Option 3;    Mohsen      `Treating Pet: Mohsen (ID: 102, Owner: Mostafa)`; visit completed, note updated, logged to stack                                      ✅ PASS
-              highest-priority   documented   (priority                                                                                                                                         
-              visit              medical note 2) treated                                                                                                                                        
-                                              first; note                                                                                                                                       
-                                              updated and                                                                                                                                       
-                                              log pushed                                                                                                                                        
-                                              to stack                                                                                                                                          
-
-  TC-22       Pop latest visit   Option 4     Newest log  `Popped latest visit log: Pet #102 (Mohsen) - Controlled head bleeding, cleaned wound with antiseptic, prescribed topical ointment`   ✅ PASS
-              log                             removed and                                                                                                                                       
-                                              displayed                                                                                                                                         
-
-  TC-23       Pop empty stack    Option 4     Message     `Visit history stack is empty. Nothing to undo/pop.`                                                                                  ✅ PASS
-                                 again        shown; no                                                                                                                                         
-                                              crash                                                                                                                                             
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-## 4. Search and Sort --- Options 5, 6 & 7
-
-  -----------------------------------------------------------------------------------------------------------------------------
-  TC          Scenario     Input       Expected Result  Actual Result                                               Status
-  ----------- ------------ ----------- ---------------- ----------------------------------------------------------- -----------
-  TC-24       Search       ID 102      Full record      Found ID 102: Mohsen, Turtle, age 5, owner Mostafa, with    ✅ PASS
-              existing pet             displayed,       documented medical note                                     
-              by ID (BST)              including                                                                    
-                                       updated note                                                                 
-
-  TC-25       Search ID    ID 1        Not-found        `No pet found with ID 1.`                                   ✅ PASS
-              not found                message                                                                      
-
-  TC-26       Search       Name Liza   Matching pet     `Match -> ID: 107 \| Name: Liza \| Age: 1 \| Owner: Liza`   ✅ PASS
-              existing pet             displayed                                                                    
-              by name                                                                                               
-
-  TC-27       Search name  Name Asya   Not-found        `No pet found with name "Asya".`                            ✅ PASS
-              not found                message                                                                      
-
-  TC-28       Sort by name Option 7    All 9 pets       Cleo, Coco, Joy, Lili, Liza, Meme, Mohsen, Tom, Zico (with  ✅ PASS
-              (insertion               displayed        IDs and ages)                                               
-              sort)                    alphabetically                                                               
-  -----------------------------------------------------------------------------------------------------------------------------
-
-## 5. Update and Delete Records --- Options 8 & 9
-
-  -----------------------------------------------------------------------------------------------------------------
-  TC          Scenario      Input       Expected    Actual Result                                       Status
-                                        Result                                                          
-  ----------- ------------- ----------- ----------- --------------------------------------------------- -----------
-  TC-29       Update        ID 102 and  Record      `Pet ID 102 updated in both Linked List and BST.`   ✅ PASS
-              existing pet  updated     updated in                                                      
-                            fields      Linked List                                                     
-                                        and BST                                                         
-
-  TC-30       Delete        ID 108      Removed     `Pet ID 108 deleted from records.`                  ✅ PASS
-              existing pet              from BST                                                        
-                                        and Linked                                                      
-                                        List                                                            
-
-  TC-31       Delete        ID 109      Error       `Error: Pet with ID 109 was not found.`             ✅ PASS
-              nonexistent               shown; no                                                       
-              pet                       changes                                                         
-  -----------------------------------------------------------------------------------------------------------------
-
-## 6. System Overview, Stack, Menu Input and Exit --- Options 10 & 0
-
-  ------------------------------------------------------------------------------------------------------------------
-  TC          Scenario      Input       Expected Result Actual Result                                    Status
-  ----------- ------------- ----------- --------------- ------------------------------------------------ -----------
-  TC-32       Overview of   Option 10   Structures      List 8, BST 8, Queue 2, Stack 0; records         ✅ PASS
-              populated                 consistent      100--107; queue                                  
-              system                    after tests     `[ID: 103, P:1] -> [ID: 101, P:0]`; traversals   
-                                                        shown; stack empty                               
-
-  TC-33       Overview of   Option 10   All structure   List, BST, queue, and visit stack all empty with ✅ PASS
-              empty system  in fresh    sizes 0; empty  respective messages                              
-                            run         messages shown                                                   
-
-  TC-34       Full visit    Separate    First 100 logs  Visit notes #100 to #1 shown;                    ✅ PASS
-              stack (LIFO)  run: 101    retained        `Visit Stack Size: 100`                          
-                            visits for  newest-first;                                                    
-                            pet 100     101st not added                                                  
-                            (Max)                                                                        
-
-  TC-35       Non-numeric   `abs`       Rejected; menu  `Invalid input. Please enter a valid integer.`   ✅ PASS
-              menu input                asks again                                                       
-
-  TC-36       Menu option   `19`        Rejected; menu  `Invalid menu option. Try again.`                ✅ PASS
-              out of range              shown again                                                      
-
-  TC-37       Exit program  Option 0    Program closes  `Exiting system. Goodbye!`                       ✅ PASS
-                                        safely                                                           
-  ------------------------------------------------------------------------------------------------------------------
-
-## Test Results Summary
+## Summary of Test Results
 
   ------------------------------------------------------------------------
-  Feature               Test Case Range                             Passed
+  Feature               Test Cases                                  Passed
   --------------------- --------------------- ----------------------------
-  Register new pet      TC-01 to TC-13                            13/13 ✅
+  Register new pet      TC-01 to TC-13                               13/13
+  (Option 1)                                  
 
-  Check in to priority  TC-14 to TC-19                              6/6 ✅
-  queue                                       
+  Check in to priority  TC-14 to TC-19                                 6/6
+  queue (Option 2)                            
 
-  Complete visit and    TC-20 to TC-23                              4/4 ✅
-  visit stack                                 
+  Complete visit and    TC-20 to TC-23                                 4/4
+  visit stack (Options                        
+  3 and 4)                                    
 
-  Search and sort       TC-24 to TC-28                              5/5 ✅
+  Search and sort       TC-24 to TC-28                                 5/5
+  (Options 5, 6 and 7)                        
 
-  Update and delete     TC-29 to TC-31                              3/3 ✅
+  Update and delete     TC-29 to TC-31                                 3/3
+  (Options 8 and 9)                           
 
-  System overview,      TC-32 to TC-37                              6/6 ✅
+  System overview,      TC-32 to TC-37                                 6/6
   stack, menu input and                       
-  exit                                        
+  exit (Options 10 and                        
+  0)                                          
 
-  **TOTAL**             **TC-01 to TC-37**             **37/37 (100%) ✅**
+  **Total**             **TC-01 to TC-37**                **37/37 (100%)**
   ------------------------------------------------------------------------
