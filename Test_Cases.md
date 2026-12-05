@@ -81,31 +81,3 @@ Priority levels are: `0 = normal`, `1 = urgent`, `2 = emergency`.
 | **TC-36** | Menu | Out-of-range menu option | Option: `19` | `Invalid menu option. Try again.` | Pass ✅ |
 | **TC-37** | `0` | Exit system cleanly | Option: `0` | `Exiting system. Goodbye!` | Pass ✅ |
 
-## Summary of Test Results
-
-  ------------------------------------------------------------------------
-  Feature               Test Cases                                  Passed
-  --------------------- --------------------- ----------------------------
-  Register new pet      TC-01 to TC-13                               13/13
-  (Option 1)                                  
-
-  Check in to priority  TC-14 to TC-19                                 6/6
-  queue (Option 2)                            
-
-  Complete visit and    TC-20 to TC-23                                 4/4
-  visit stack (Options                        
-  3 and 4)                                    
-
-  Search and sort       TC-24 to TC-28                                 5/5
-  (Options 5, 6 and 7)                        
-
-  Update and delete     TC-29 to TC-31                                 3/3
-  (Options 8 and 9)                           
-
-  System overview,      TC-32 to TC-37                                 6/6
-  stack, menu input and                       
-  exit (Options 10 and                        
-  0)                                          
-
-  **Total**             **TC-01 to TC-37**                **37/37 (100%)**
-  ------------------------------------------------------------------------
