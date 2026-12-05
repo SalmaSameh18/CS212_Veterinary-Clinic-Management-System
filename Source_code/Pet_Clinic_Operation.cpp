@@ -190,7 +190,7 @@ bool ClinicOperations::checkInPet()
 	Pet* pet = petTree.search(id);
 	if (pet == nullptr)
 	{
-		cout << "Error: Pet ID " << id << " not found. Register to pet first. \n";
+		cout << "Error: Pet ID " << id << " not found. Register the pet first. \n";
 		return false;
 	}
 
@@ -275,9 +275,9 @@ void ClinicOperations::searchPetByName()const{
 	for (int i = 0; i < n;i++) {
 		if (tempArr[i].name == target){
 			cout << "Match -> ID: " << tempArr[i].id
-				<< "| Name: " << tempArr[i].name
-				<< "| Age: " << tempArr[i].age
-				<< "| Owner: " << tempArr[i].owner << "\n";
+				<< " | Name: " << tempArr[i].name
+				<< " | Age: " << tempArr[i].age
+				<< " | Owner: " << tempArr[i].owner << "\n";
 			matches++;
 		}
 	}
