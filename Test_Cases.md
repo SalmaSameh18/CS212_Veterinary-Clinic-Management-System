@@ -1,18 +1,16 @@
-# CS212 -- Veterinary Clinic Management System
+# CS212 – Veterinary Clinic Management System — Test Cases (TC-01 to TC-37)
 
-## Test Cases (TC-01 to TC-37)
+| | |
+| ----- | ----- |
+| **Project** | Veterinary Clinic Management System |
+| **Course** | CS212 – Data Structures |
+| **Practical Section** | 7182 |
+| **Team** | 17 |
+| **Overall result** | **37/37 test cases passed (100%) ✅** |
 
-**Project:** Veterinary Clinic Management System\
-**Course:** CS212 -- Data Structures\
-**Practical Section:** 7182\
-**Team:** 17\
-**Overall result:** 37/37 test cases passed (100%)✅
+## Test Method
 
-### Test Method
-
-Tests were run from the main menu of the final program in the documented
-order. Some tests depend on data or changes created by earlier tests.
-Priority levels are: `0 = normal`, `1 = urgent`, `2 = emergency`.
+Tests were run from the main menu of the final program in the documented order. Some tests depend on data or changes created by earlier tests. Priority levels are: `0` = normal, `1` = urgent, `2` = emergency.
 
 ## 1. Register New Pet (Option 1)
 
@@ -30,7 +28,7 @@ Priority levels are: `0 = normal`, `1 = urgent`, `2 = emergency`.
 | **TC-10** | Duplicate Pet ID | ID: `102` (already registered) | `Error: A pet with ID 102 already exists.` | Pass ✅ |
 | **TC-11** | Non-positive Pet ID | ID: `-1` | `Error: ID must be greater than 0.` | Pass ✅ |
 | **TC-12** | Negative Pet Age | ID: `109`, Name: `Zico`, Species: `Dog`, Age: `-2`, Gender: `Male`, Owner: `Zico`, Phone: `01098765432`, Note: `Checkup` | `Error: Pet age cannot be negative.` | Pass ✅ |
-| **TC-13** | EOF / Invalid Age stream | ID: `200`, Name: `^Z`, Age: EOF | `Invalid input. Please enter a valid integer.` | Pass ✅ |
+| **TC-13** | EOF / Invalid Age stream | ID: `200`, Name: `^Z`, Age: EOF | `Invalid input. Please enter a valid integer.` (no crash) | Pass ✅ |
 
 ## 2. Check In Pet to Waiting Queue — Priority (Option 2)
 
@@ -76,8 +74,19 @@ Priority levels are: `0 = normal`, `1 = urgent`, `2 = emergency`.
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | **TC-32** | `10` | Display populated system overview | Option `10` | Shows Linked List Size: `8`, BST Size: `8`, Waiting Queue Size: `2`, Visit Stack Size: `0`, records `100`–`107`, BST Inorder/Preorder traversals, Queue `[ID: 103, P:1] -> [ID: 101, P:0]`, and empty stack message. | Pass ✅ |
 | **TC-33** | `10` | Display empty system overview | Option `10` (empty structures) | Shows sizes `0` across Linked List, BST, Waiting Queue, and Visit Stack, with empty messages for each structure. | Pass ✅ |
-| **TC-34** | — | Visit stack at max capacity | Repeated visits up to `Max` (`#100 (Max) - Visit note #11` down to `#1`) | Stack retains entries up to maximum capacity (`Max`) in LIFO order. | Pass ✅ |
+| **TC-34** | — | Full visit stack (LIFO order) | Separate run: `101` visits completed for pet `100` (Max) | The stack keeps the first 100 logs, newest first; the 101st log is not added because the stack is full. Actual: `Pet #100 (Max) - Visit note #100` down to `#1`, newest first (`Visit Stack Size: 100`). | Pass ✅ |
 | **TC-35** | Menu | Non-numeric menu input | Option: `abs` | `Invalid input. Please enter a valid integer.` | Pass ✅ |
 | **TC-36** | Menu | Out-of-range menu option | Option: `19` | `Invalid menu option. Try again.` | Pass ✅ |
 | **TC-37** | `0` | Exit system cleanly | Option: `0` | `Exiting system. Goodbye!` | Pass ✅ |
 
+## Summary of Test Results
+
+| Feature | Test Cases | Passed |
+| ----- | ----- | ----- |
+| Register new pet (Option 1) | TC-01 to TC-13 | 13/13 |
+| Check in to priority queue (Option 2) | TC-14 to TC-19 | 6/6 |
+| Complete visit and visit stack (Options 3 and 4) | TC-20 to TC-23 | 4/4 |
+| Search and sort (Options 5, 6 and 7) | TC-24 to TC-28 | 5/5 |
+| Update and delete (Options 8 and 9) | TC-29 to TC-31 | 3/3 |
+| System overview, stack, menu input and exit (Options 10 and 0) | TC-32 to TC-37 | 6/6 |
+| **Total** | **TC-01 to TC-37** | **37/37 (100%)** |
