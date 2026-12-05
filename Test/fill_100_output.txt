@@ -1,0 +1,3086 @@
+﻿
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter Pet ID: Enter Pet Name: Enter Species (e.g., Cat, Dog): Enter Age (years): Enter Gender: Enter Owner Name: Enter Owner Phone: Enter Initial Medical Note: Pet "Max" (ID: 100) registered successfully. 
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Enter registered Pet ID to check into waiting queue: Enter Priority level (0 = normal, 1 = urgent, 2 = emergency): Checked in Max (ID: 100) with priority 0.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Treating Pet: Max (ID: 100, Owner: Omar)
+Enter visit treatment note:Visit completed, medical note updated, and visit logged to stack.
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: 
+--- Clinic System Overview ---
+Linked List Size: 1
+BST Size: 1
+Waiting Queue Size: 0
+Visit Stack Size: 100
+
+1. [ID: 100] Max | Species: Dog | Age: 3 | Gender: Male
+Owner: Omar (01000000000)
+Note: Visit note #101
+
+ BST Inorder:[ID: 100 - Max] 
+BST Preorder :[ID: 100 - Max] 
+
+ Waiting queue is empty.
+Visit History (Most Recent First):
+-Pet #100 (Max) - Visit note #100
+-Pet #100 (Max) - Visit note #99
+-Pet #100 (Max) - Visit note #98
+-Pet #100 (Max) - Visit note #97
+-Pet #100 (Max) - Visit note #96
+-Pet #100 (Max) - Visit note #95
+-Pet #100 (Max) - Visit note #94
+-Pet #100 (Max) - Visit note #93
+-Pet #100 (Max) - Visit note #92
+-Pet #100 (Max) - Visit note #91
+-Pet #100 (Max) - Visit note #90
+-Pet #100 (Max) - Visit note #89
+-Pet #100 (Max) - Visit note #88
+-Pet #100 (Max) - Visit note #87
+-Pet #100 (Max) - Visit note #86
+-Pet #100 (Max) - Visit note #85
+-Pet #100 (Max) - Visit note #84
+-Pet #100 (Max) - Visit note #83
+-Pet #100 (Max) - Visit note #82
+-Pet #100 (Max) - Visit note #81
+-Pet #100 (Max) - Visit note #80
+-Pet #100 (Max) - Visit note #79
+-Pet #100 (Max) - Visit note #78
+-Pet #100 (Max) - Visit note #77
+-Pet #100 (Max) - Visit note #76
+-Pet #100 (Max) - Visit note #75
+-Pet #100 (Max) - Visit note #74
+-Pet #100 (Max) - Visit note #73
+-Pet #100 (Max) - Visit note #72
+-Pet #100 (Max) - Visit note #71
+-Pet #100 (Max) - Visit note #70
+-Pet #100 (Max) - Visit note #69
+-Pet #100 (Max) - Visit note #68
+-Pet #100 (Max) - Visit note #67
+-Pet #100 (Max) - Visit note #66
+-Pet #100 (Max) - Visit note #65
+-Pet #100 (Max) - Visit note #64
+-Pet #100 (Max) - Visit note #63
+-Pet #100 (Max) - Visit note #62
+-Pet #100 (Max) - Visit note #61
+-Pet #100 (Max) - Visit note #60
+-Pet #100 (Max) - Visit note #59
+-Pet #100 (Max) - Visit note #58
+-Pet #100 (Max) - Visit note #57
+-Pet #100 (Max) - Visit note #56
+-Pet #100 (Max) - Visit note #55
+-Pet #100 (Max) - Visit note #54
+-Pet #100 (Max) - Visit note #53
+-Pet #100 (Max) - Visit note #52
+-Pet #100 (Max) - Visit note #51
+-Pet #100 (Max) - Visit note #50
+-Pet #100 (Max) - Visit note #49
+-Pet #100 (Max) - Visit note #48
+-Pet #100 (Max) - Visit note #47
+-Pet #100 (Max) - Visit note #46
+-Pet #100 (Max) - Visit note #45
+-Pet #100 (Max) - Visit note #44
+-Pet #100 (Max) - Visit note #43
+-Pet #100 (Max) - Visit note #42
+-Pet #100 (Max) - Visit note #41
+-Pet #100 (Max) - Visit note #40
+-Pet #100 (Max) - Visit note #39
+-Pet #100 (Max) - Visit note #38
+-Pet #100 (Max) - Visit note #37
+-Pet #100 (Max) - Visit note #36
+-Pet #100 (Max) - Visit note #35
+-Pet #100 (Max) - Visit note #34
+-Pet #100 (Max) - Visit note #33
+-Pet #100 (Max) - Visit note #32
+-Pet #100 (Max) - Visit note #31
+-Pet #100 (Max) - Visit note #30
+-Pet #100 (Max) - Visit note #29
+-Pet #100 (Max) - Visit note #28
+-Pet #100 (Max) - Visit note #27
+-Pet #100 (Max) - Visit note #26
+-Pet #100 (Max) - Visit note #25
+-Pet #100 (Max) - Visit note #24
+-Pet #100 (Max) - Visit note #23
+-Pet #100 (Max) - Visit note #22
+-Pet #100 (Max) - Visit note #21
+-Pet #100 (Max) - Visit note #20
+-Pet #100 (Max) - Visit note #19
+-Pet #100 (Max) - Visit note #18
+-Pet #100 (Max) - Visit note #17
+-Pet #100 (Max) - Visit note #16
+-Pet #100 (Max) - Visit note #15
+-Pet #100 (Max) - Visit note #14
+-Pet #100 (Max) - Visit note #13
+-Pet #100 (Max) - Visit note #12
+-Pet #100 (Max) - Visit note #11
+-Pet #100 (Max) - Visit note #10
+-Pet #100 (Max) - Visit note #9
+-Pet #100 (Max) - Visit note #8
+-Pet #100 (Max) - Visit note #7
+-Pet #100 (Max) - Visit note #6
+-Pet #100 (Max) - Visit note #5
+-Pet #100 (Max) - Visit note #4
+-Pet #100 (Max) - Visit note #3
+-Pet #100 (Max) - Visit note #2
+-Pet #100 (Max) - Visit note #1
+
+========== VETERINARY CLINIC MENU ==========
+1. Register New Pet 
+2. Check In Pet to Waiting Queue (Priority) 
+3. Complete Next Visit (Queue -> Update Record -> Stack ) 
+4. Undo / Pop last visit Log (Stack) 
+5. Search Pet by ID (BST)
+6. Search Pet by Name (Linear Search)
+7. Sort & Display Pets by Name (Insertion Sort)
+8. Update Pet Record 
+9. Delete Pet Record 
+10. Display Full System Overview 
+0. Exit 
+Choose an option: Exiting system. Goodbye!
