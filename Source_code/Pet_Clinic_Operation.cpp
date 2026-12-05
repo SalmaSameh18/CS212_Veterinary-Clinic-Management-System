@@ -176,7 +176,8 @@ bool ClinicOperations::deletePetRecord()
 		{
 			cout << " and removed from waiting queue.\n";
 		}
-		cout << "\n";
+		else{
+		cout << ".\n";}
 		return true;
 	}
 
