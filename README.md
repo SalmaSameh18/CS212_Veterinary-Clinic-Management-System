@@ -69,8 +69,8 @@ CS212_Veterinary-Clinic-Management-System/
 ├── Test_Cases.md
 ├── Screenshots/
 │   ├── *.png                 (execution screenshots)
-│   ├── fill_100.txt          (sample input for TC-34)
-│   └── fill_100_output.txt   (program output for that input)
+│   ├── fill_101.txt          (sample input for TC-34)
+│   └── fill_101_output.txt   (program output for that input)
 └── Source_code/
     ├── Pet.h
     ├── pet_BST.h
@@ -100,8 +100,8 @@ CS212_Veterinary-Clinic-Management-System/
 | `Pet_Clinic_Operation.h`, `Pet_Clinic_Operation.cpp` | Clinic operations, input validation, searching, sorting, the menu and the coordination between the data structures. |
 | `pet_main.h`, `pet_main.cpp` | Program entry point: creates the data structures and starts the menu. |
 | `clinic_app.exe` | Ready-built Windows executable of the final code (it can also be rebuilt with the commands in Section 6). |
-| `Screenshots/fill_100.txt` | Sample input that registers one pet and completes 101 visits, used for TC-34 (full visit stack). |
-| `Screenshots/fill_100_output.txt` | The program's output for `fill_100.txt`. |
+| `Screenshots/fill_101.txt` | Sample input that registers one pet and completes 101 visits, used for TC-34 (full visit stack). |
+| `Screenshots/fill_101_output.txt` | The program's output for `fill_101.txt`. |
 
 ## 5. Setup Instructions
 
@@ -156,18 +156,18 @@ Run:
 
 ### Run with the Sample Input (optional)
 
-The file `Screenshots/fill_100.txt` repeats TC-34 automatically (101 visits for one pet, then the system overview).
+The file `Screenshots/fill_101.txt` repeats TC-34 automatically (101 visits for one pet, then the system overview).
 
 Windows (Command Prompt):
 
 ```bat
-clinic_app.exe < ..\Screenshots\fill_100.txt
+Get-Content .\fill_101.txt | .\clinic_app.exe
 ```
 
 Windows (PowerShell):
 
 ```powershell
-Get-Content ..\Screenshots\fill_100.txt | .\clinic_app.exe
+Get-Content .\fill_101.txt | .\clinic_app.exe
 ```
 
 Linux / macOS:
